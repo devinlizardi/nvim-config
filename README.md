@@ -41,6 +41,19 @@ Conflict-marker navigation and resolution.
 | `<leader>gx` | List conflicts in quickfix |
 | `<leader>gr` | Refresh conflict detection |
 
+### `octo.lua` — [`pwntester/octo.nvim`](https://github.com/pwntester/octo.nvim)
+Tweaks on top of LazyVim's `util.octo` extra. `use_local_fs` makes review diffs edit the real files when the PR's branch is checked out. `lua/config/octo_attach.lua` adds media attachments to PR descriptions:
+
+- Pasting, or `p`/`P`, of paths that are all images or videos (as spf `ctrl+p` copies them) inserts `![name](<path>)` references.
+- `:w` uploads every local file the description references with `gh pr edit --attach`, then reloads the buffer with the asset URLs.
+
+| Key | Action |
+| --- | --- |
+| `<leader>gv` | Review the PR for the current branch |
+| `<leader>gm` | My open PRs |
+| `<leader>gn` | PRs that need my review |
+| `<leader>ga` | In a PR buffer: pick media with spf and insert references (`e` chooses) |
+
 ### `rip-substitute.lua` — [`chrisgrieser/nvim-rip-substitute`](https://github.com/chrisgrieser/nvim-rip-substitute)
 Ripgrep-powered substitute UI.
 
